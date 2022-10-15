@@ -12,3 +12,18 @@ git clone https://github.com/ahpohl/Xiaomi-temp-humidity-monitor.git
 
 # Compile and flash ESPHome
 
+Follow the manual Linux install (https://esphome.io/guides/installing_esphome.html) as docker is not possible on a Rapsi 2 with too little ram. The ESPHome is installed into a virtual python environment to not interfere with the Debian system python packages.
+```
+cd Xiaomi-temp-humidity-monitor/esphome
+sudo apt install python3-venv
+python -m venv venv
+source venv/bin/activate
+```
+Now download and install ESPHome into the virtual environment:
+```
+pip3 install esphome
+```
+Edit the `nodemcu.yaml` file and change the Wifi network and password to your own network credentials. Now connect the ESP device to the Raspberry Pi and compile and flash the ESPHome firmware:
+```
+esphome run nodemcu.yaml
+```
