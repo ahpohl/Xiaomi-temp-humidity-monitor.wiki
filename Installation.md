@@ -79,9 +79,9 @@ Check that the ESP device has found the Wifi network and successfully connected 
 
 # Database Setup
 
-## Package Installation
-
 Most of the steps described next are very similar to the database setup I use for my utility meters (electricity, gas, water, solar) and the setup is described [here](https://github.com/ahpohl/smartmeter/wiki/Database-setup). I am going to describe briefly what needs to be done for ESPHome in the following section.
+
+## Package Installation
 
 Install PostgreSQL database server, client and the pg_cron extension:
 ```
