@@ -129,8 +129,8 @@ sudo -u postgres psql -U postgres < verify.sql
 
 # Node-RED
 
-Install Node-RED:
+Due to a bug in the .deb package we cannot install Node-RED by just doing the usual `apt install nodered`. Instead we need a manual install for the Raspberry Pi as described on the Node-RED [getting started](https://nodered.org/docs/getting-started/raspberrypi) guide:
 ```
-sudo apt install nodered
+bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered) --node18 --nodered-user=$USER
 ```
-Enable and start the node-red service. Go to http://hostname:1883 and open the Node-RED web interface.
+Once finished, enable and start the `nodered` service. Go to `http://<hostname>:1880` and open the Node-RED web interface.
