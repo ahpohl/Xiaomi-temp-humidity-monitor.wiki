@@ -98,5 +98,12 @@ apt install timescaledb-2-postgresql-13
 ```
 Enable and start the `postgresql` service.
 
-## Database Schema Setup
+## Database Schema
+
+Create a new database `esphome` and add a role named `mqtt`.
+```
+psql -U postgres -c "CREATE DATABASE esphome"
+psql -U postgres -c "CREATE USER mqtt WITH PASSWORD 'your secure password';"
+```
+The schema files are located in the `postgres` folder.
 
