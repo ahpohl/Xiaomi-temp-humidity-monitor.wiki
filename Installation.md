@@ -96,12 +96,12 @@ wget --quiet -O - https://packagecloud.io/timescale/timescaledb/gpgkey | apt-key
 apt update
 apt install timescaledb-2-postgresql-13
 ```
-Enable the `timescaledb` and `pg_cron` extensions in `/etc/postgresql/13/main/postgresql.conf`
+Open the configuration file `/etc/postgresql/13/main/postgresql.conf` and enable the `timescaledb` and `pg_cron` extensions 
 ```
 shared_preload_libraries = 'timescaledb,pg_cron'        # (change requires restart)
 cron.database_name = 'pg_cron'
 ```
-Enable and start the `postgresql` service.
+Add `listen_addresses = '*'` in the CONNECTIONS AND AUTHENTICATION section. This instruct the server to listen on all network interfaces. Enable and start the `postgresql` service.
 
 ## Database Schema
 
