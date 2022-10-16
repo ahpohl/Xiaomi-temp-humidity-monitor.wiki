@@ -79,7 +79,7 @@ Check that the ESP device has found the Wifi network and successfully connected 
 
 # Database Setup
 
-Most of the steps described next are very similar to the database setup I use for my utility meters (electricity, gas, water, solar) and the setup is described [here](https://github.com/ahpohl/smartmeter/wiki/Database-setup). I am going to describe briefly what needs to be done for ESPHome in the following section.
+Most of the steps described next are very similar to the database setup I use for my utility meters ([electricity](https://github.com/ahpohl/smartmeter), [gas](https://github.com/ahpohl/gasmeter), [solar](https://github.com/ahpohl/solarmeter) and [water](https://github.com/jomjol/AI-on-the-edge-device)) and the setup is described [here](https://github.com/ahpohl/smartmeter/wiki/Database-setup). I am going to describe briefly what needs to be done for ESPHome in the following section.
 
 ## Package Installation
 
