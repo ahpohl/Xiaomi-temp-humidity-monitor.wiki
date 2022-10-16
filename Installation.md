@@ -11,7 +11,7 @@ git clone https://github.com/ahpohl/Xiaomi-temp-humidity-monitor.git
 ```
 # MQTT Broker
 
-First we need to install the Mosquitto MQTT broker:
+Install the Mosquitto MQTT broker:
 ```
 sudo apt install mosquitto
 ```
@@ -19,11 +19,11 @@ Create a file `/etc/mosquitto/conf.d/local.conf` and specify the username/passwo
 ```
 password_file /etc/mosquitto/pwfile
 ```
-Then create a user `mqtt` with a new password:
+Create a user `mqtt` with a new password:
 ```
 sudo mosquitto_passwd -c /etc/mosquitto/pwfile mqtt
 ```
-Finally enable and start the mosquitto service.
+Enable and start the mosquitto service.
 
 # Compile and flash ESPHome
 
