@@ -77,3 +77,11 @@ esphome run nodemcu.yaml
 Check that the ESP device has found the Wifi network and successfully connected to the network and the MQTT broker. There is also a web interface at [http://nodemcu](http://nodemcu), which shows the received values and the device log output. After 10 minutes (latest) the temp/humidity values should populate the initially empty table.
 
 # Database Setup
+
+Most of the steps described next are very similar to the database setup I use for my utility meters (electricity, gas, water, solar) and the setup is described [here](https://github.com/ahpohl/smartmeter/wiki/Database-setup). I am going to describe briefly what needs to be done for ESPHome in the following section.
+
+
+Install PostgreSQL database server and client, TimescaleDB and pg_cron extensions:
+```
+sudo apt install postgresql postgresql-13-cron postgresql-13-timescaledb
+```
