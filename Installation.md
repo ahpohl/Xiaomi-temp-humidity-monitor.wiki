@@ -126,3 +126,11 @@ Verify that the database tables, views and cron jobs have been created successfu
 ```
 sudo -u postgres psql -U postgres < verify.sql
 ```
+
+# Node-RED
+
+Install Node-RED:
+```
+sudo apt install nodered
+```
+Enable and start the node-red service. Go to http://hostname:1883 and open the Node-RED web interface.
