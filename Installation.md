@@ -143,3 +143,5 @@ curl -X POST http://localhost:1880/flows -H 'content-type: application/json' -d 
 ```
 The sensors flow looks like this:
 ![Fig: Node Red flow screenshot](images/node-red-sensors-flow.png)
+
+Now we have to enter the MQTT and PostgreSQL credentials. Click on the `+/sensor/+/state` MQTT node, edit the MQTT server connection by clicking on the pen icon and enter the user "mqtt" and the password under the security tab. Click done. Next click on the `postgresql` node, edit the server connection and enter the credentials user "mqtt" and the password "mqtt" (or whatever you have chosen instead in the database setup section). Click done and deploy the new config.
