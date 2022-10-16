@@ -64,7 +64,11 @@ Now download and install ESPHome into the virtual environment:
 ```
 pip3 install esphome
 ```
-Edit the `nodemcu.yaml` file and change the Wifi network and password to your own network credentials. Now connect the ESP device to the Raspberry Pi and compile and flash the ESPHome firmware:
+Before you can compile and flash the ESPHome firmware, you need to edit the `nodemcu.yaml` device configuration file.
+* change the Wifi network and password to your own network credentials
+* enter the IP address of the Raspberry Pi after `broker:` and the MQTT credentials
+* enter the bind key and mac address of the Xiaomi device extracted above in the `sensor:` section
+Now connect the ESP device to the Raspberry Pi and compile and flash the ESPHome firmware:
 ```
 esphome run nodemcu.yaml
 ```
