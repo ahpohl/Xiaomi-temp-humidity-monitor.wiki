@@ -85,3 +85,4 @@ Install PostgreSQL database server and client, TimescaleDB and pg_cron extension
 ```
 sudo apt install postgresql postgresql-13-cron postgresql-13-timescaledb
 ```
+Enable and start the `postgresql` service.
