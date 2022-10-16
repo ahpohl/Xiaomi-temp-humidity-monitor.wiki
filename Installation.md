@@ -160,4 +160,8 @@ echo "deb https://packages.grafana.com/oss/deb stable main" | sudo tee -a /etc/a
 sudo apt update
 sudo apt install grafana
 ```
-Enable and start the `grafana-server` service. Open a browser and go to `http://<hostname>:3000`.
+Follow the next steps:
+1. Enable and start the `grafana-server` service. 
+2. Open a browser and go to `http://<hostname>:3000`.
+3. Log in to Grafana with the default username admin, and the default password admin.
+4. Change the password for the admin user when asked.
