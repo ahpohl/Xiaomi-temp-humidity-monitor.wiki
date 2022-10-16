@@ -133,4 +133,8 @@ Due to a bug in the .deb package we cannot install Node-RED by just doing the us
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered) --node18 --nodered-user=$USER
 ```
-Enable and start the `nodered` service. Go to `http://<hostname>:1880` and open the Node-RED web interface.
+Install the extra PostgreSQL client node. Although it is easy to install the nodes with the palette manager in the web gui, it is also possible to install nodes directly with npm:
+```
+npm install @digitaloak/node-red-contrib-digitaloak-postgresql 
+```
+Enable and start the `nodered` service. Go to `http://<hostname>:1880` and open the Node-RED web interface. Import the `sensors.json` flow in the `node-red` directory by copy/paste the json code into the import field (or uploading the file via browser).
