@@ -160,4 +160,4 @@ echo "deb https://packages.grafana.com/oss/deb stable main" | sudo tee -a /etc/a
 sudo apt update
 sudo apt install grafana
 ```
-Enable and start the `grafana-server` service.
+Enable and start the `grafana-server` service. Open a browser and go to http://<hostname>:3000
