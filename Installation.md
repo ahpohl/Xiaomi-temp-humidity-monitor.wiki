@@ -117,3 +117,7 @@ Create the `pg_cron` database and enable cron jobs to automatically keep the mat
 psql -U postgres -c "CREATE DATABASE pg_cron"
 psql -U postgres < pg_cron.sql
 ```
+Verify that the database tables, views and cron jobs have been created successfully:
+```
+psql -U postgres < verify.sql
+```
