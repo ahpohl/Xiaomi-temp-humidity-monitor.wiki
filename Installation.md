@@ -148,3 +148,7 @@ Now we have to enter the MQTT and PostgreSQL credentials.
 * Click on the `+/sensor/+/state` MQTT node, edit the MQTT server connection by clicking on the pen icon and enter the user "mqtt" and the password under the security tab. Click done.
 * Click on the `postgresql` node, edit the server connection and enter the credentials user "mqtt" and the password "mqtt" (or whatever you have chosen instead in the database setup section). Click done
 * Hit the big red deploy button and load the new config
+
+At this point the payload from the Xiaomi temp/humidity sensor should be flowing from the MQTT node to the postgres node and inserted into the database. You can verify the data flow by enabling the debug nodes and watch the debug tab for errors.
+
+# Grafana
