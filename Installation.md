@@ -82,8 +82,17 @@ Check that the ESP device has found the Wifi network and successfully connected 
 Most of the steps described next are very similar to the database setup I use for my utility meters (electricity, gas, water, solar) and the setup is described [here](https://github.com/ahpohl/smartmeter/wiki/Database-setup). I am going to describe briefly what needs to be done for ESPHome in the following section.
 
 
-Install PostgreSQL database server and client, TimescaleDB and pg_cron extensions:
+Install PostgreSQL database server, client and the pg_cron extension:
 ```
-sudo apt install postgresql postgresql-13-cron postgresql-13-timescaledb
+sudo apt install postgresql postgresql-13-cron
+```
+TimescaleDB is not available in Debian Bullseye, but .deb packages for Debian and Ubuntu are on the TimescaleDB website with [instructions](https://docs.timescale.com/install/latest/self-hosted/installation-debian/).
+
+As root run:
+```
+echo "deb https://packagecloud.io/timescale/timescaledb/debian/ $(lsb_release -c -s) main" > /etc/apt/sources.list.d/timescaledb.list
+wget --quiet -O - https://packagecloud.io/timescale/timescaledb/gpgkey | apt-key add -
+apt update
+apt install timescaledb-2-postgresql-13
 ```
 Enable and start the `postgresql` service.
