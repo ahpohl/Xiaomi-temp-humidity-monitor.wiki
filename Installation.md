@@ -142,3 +142,4 @@ Enable and start the `nodered` service. Go to `http://<hostname>:1880` and open 
 curl -X POST http://localhost:1880/flows -H 'content-type: application/json' -d @sensors.json
 ```
 The sensors flow looks like this:
+![Fig: Node Red flow screenshot](images/node-red-sensors-flow.png)
