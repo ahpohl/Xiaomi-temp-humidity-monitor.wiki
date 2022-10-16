@@ -137,4 +137,8 @@ Install the extra PostgreSQL client node. Although it is easy to install the nod
 ```
 npm install @digitaloak/node-red-contrib-digitaloak-postgresql 
 ```
-Enable and start the `nodered` service. Go to `http://<hostname>:1880` and open the Node-RED web interface. Import the `sensors.json` flow in the `node-red` directory by copy/paste the json code into the import field (or uploading the file via browser).
+Enable and start the `nodered` service. Go to `http://<hostname>:1880` and open the Node-RED web interface. Import the `sensors.json` flow in the `node-red` directory directly from the command line:
+```
+curl -X POST http://localhost:1880/flows -H 'content-type: application/json' -d @sensors.json
+```
+Alternatively copy/paste the json code into the import field (or upload the file via browser). The sensors flow looks like this:
