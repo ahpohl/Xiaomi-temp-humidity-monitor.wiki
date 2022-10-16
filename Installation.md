@@ -133,7 +133,7 @@ Due to a bug in the .deb package we cannot install Node-RED by just doing the us
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered) --node18 --nodered-user=$USER
 ```
-Install the extra PostgreSQL client node. Although it is easy to install additional nodes with the palette manager in the web gui, it is also possible to install nodes directly with npm:
+Install the extra PostgreSQL client node. Although it is easy to install additional nodes with the palette manager in the web gui, it is also possible to install nodes directly with npm. Go to your node-red user directory `~/.node-red/node_modules` and run
 ```
 npm install @digitaloak/node-red-contrib-digitaloak-postgresql 
 ```
