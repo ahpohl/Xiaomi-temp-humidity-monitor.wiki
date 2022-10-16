@@ -25,6 +25,32 @@ sudo mosquitto_passwd -c /etc/mosquitto/pwfile mqtt
 ```
 Enable and start the mosquitto service.
 
+# Xiaomi Home App (extract bind key)
+
+Before we can collect the temperature and humidity values from the Xiaomi device, we need to extract the bind key. The bluetooth low energy payload we want to receive from device is encrypted and can only be read with the correct cryptographic key. The first step is to connect the thermometer to the Xiaomi Cloud using a mobile phone and the Xiaomi Home app with Android phone or Apple iPhone. Once communication is established, the bind key was generated and can retrieved using the Xiaomi Cloud Tokens Extractor (https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor)
+
+```
+git clone https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor
+```
+Install the token extractor into a python virtual environment:
+```
+cd Xiaomi-cloud-tokens-extractor
+python -m venv venv
+source venv/bin/activate
+sh run.sh
+```
+Run the token extractor and enter your Xiaomi account credentials:
+```
+   NAME:     Piano
+   ID:       blt.3.129q2e69ke000
+   BLE KEY:  fe39106baeedb7c801e3d63c4396f97e   <- bind key
+   MAC:      A4:C1:38:8C:34:B7                  <- mac address
+   IP:       62.224.162.22
+   TOKEN:    dfcdafab120da1a7227c01b4
+   MODEL:    miaomiaoce.sensor_ht.t2
+```
+Save the bind key and the mac address for later use.
+
 # Compile and flash ESPHome
 
 Follow the manual Linux install (https://esphome.io/guides/installing_esphome.html) as docker is not possible on a Rapsi 2 with too little ram. The ESPHome is installed into a virtual python environment to not interfere with the Debian system python packages.
