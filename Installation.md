@@ -27,7 +27,7 @@ Enable and start the mosquitto service.
 
 # Xiaomi Cloud Tokens Extractor
 
-Before we can collect temperature and humidity values from the Xiaomi temp/humidity monitor, we need to extract the bind key. The bluetooth low energy payload we want to receive is encrypted and can only be read with the correct cryptographic key. The first step is to connect the thermometer to the Xiaomi Cloud using a mobile phone and the Xiaomi Home App [https://apps.apple.com/de/app/xiaomi-home-xiaomi-smarthome/id957323480)](https://apps.apple.com/de/app/xiaomi-home-xiaomi-smarthome/id957323480). Once the device is added to the Xiaomi cloud and communication with the sensor established, the bind key has been generated and can be retrieved using the Xiaomi Cloud Tokens Extractor [https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor).
+Before we can collect temperature and humidity values from the Xiaomi temp/humidity monitor, we need to extract the bind key. The bluetooth low energy payload we want to receive is encrypted and can only be read with the correct cryptographic key. The first step is to connect the thermometer to the Xiaomi Cloud using a mobile phone and the [Xiaomi Home](https://apps.apple.com/de/app/xiaomi-home-xiaomi-smarthome/id957323480) App. Once the device is added to the Xiaomi cloud and communication with the sensor established, the bind key has been generated and can be retrieved using the [Xiaomi Cloud Tokens Extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor).
 
 ```
 git clone https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor
@@ -53,7 +53,7 @@ Save the bind key and the mac address for later use.
 
 # Compile and flash ESPHome
 
-Follow the manual Linux install [https://esphome.io/guides/installing_esphome.html](https://esphome.io/guides/installing_esphome.html) as docker is not possible on a Rapsi 2 with too little ram. The ESPHome is installed into a virtual python environment to not interfere with the Debian system python packages.
+Follow the [manual Linux install](https://esphome.io/guides/installing_esphome.html) as docker is not possible on a Rapsi 2 with too little ram. The ESPHome is installed into a virtual python environment to not interfere with the Debian system python packages.
 ```
 cd Xiaomi-temp-humidity-monitor/esphome
 sudo apt install python3-venv
