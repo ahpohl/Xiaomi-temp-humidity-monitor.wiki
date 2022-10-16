@@ -153,7 +153,7 @@ At this point the payload from the Xiaomi temp/humidity sensor should be flowing
 
 # Grafana
 
-There are no pre-built Grafana packages for Raspberry Pi OS. To install Grafana, we follow the instructions for Raspberry Pi on the Grafana [website](https://grafana.com/tutorials/install-grafana-on-raspberry-pi/):
+To install Grafana, we follow the instructions for Raspberry Pi on the Grafana [website](https://grafana.com/tutorials/install-grafana-on-raspberry-pi/):
 ```
 wget -q -O - https://packages.grafana.com/gpg.key | sudo apt-key add -
 echo "deb https://packages.grafana.com/oss/deb stable main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
