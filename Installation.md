@@ -133,4 +133,4 @@ Due to a bug in the .deb package we cannot install Node-RED by just doing the us
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered) --node18 --nodered-user=$USER
 ```
-Once finished, enable and start the `nodered` service. Go to `http://<hostname>:1880` and open the Node-RED web interface.
+Enable and start the `nodered` service. Go to `http://<hostname>:1880` and open the Node-RED web interface.
