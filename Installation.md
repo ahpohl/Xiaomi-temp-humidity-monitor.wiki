@@ -107,22 +107,22 @@ Enable and start the `postgresql` service.
 
 Create a new database `esphome` and add a role named `mqtt`.
 ```
-psql -U postgres -c "CREATE DATABASE esphome"
-psql -U postgres -c "CREATE USER mqtt WITH PASSWORD 'your secure password';"
+sudo -u postgres psql -U postgres -c "CREATE DATABASE esphome"
+sudo -u postgres psql -U postgres -c "CREATE USER mqtt WITH PASSWORD 'your secure password';"
 ```
 The schema files are located in the `postgres` folder and need to be processed in order:
 ```
-psql -U postgres < sensors.sql
-psql -U postgres < sensor_devices.sql
-psql -U postgres < sensors_aggreagate.sql
-psql -U postgres < sensors_views.sql
+sudo -u postgres psql -U postgres < sensors.sql
+sudo -u postgres psql -U postgres < sensor_devices.sql
+sudo -u postgres psql -U postgres < sensors_aggreagate.sql
+sudo -u postgres psql -U postgres < sensors_views.sql
 ```
 Create the `pg_cron` database and enable cron jobs to automatically keep the materialized views up-to-date:
 ```
-psql -U postgres -c "CREATE DATABASE pg_cron"
-psql -U postgres < pg_cron.sql
+sudo -u postgres psql -U postgres -c "CREATE DATABASE pg_cron"
+sudo -u postgres psql -U postgres < pg_cron.sql
 ```
 Verify that the database tables, views and cron jobs have been created successfully:
 ```
-psql -U postgres < verify.sql
+sudo -u postgres psql -U postgres < verify.sql
 ```
