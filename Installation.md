@@ -1,6 +1,7 @@
 # Operating system
 
-Installation tested on Raspberry Pi OS Lite version 11 (Debian bullseye). Minimum Hardware requirement is a Raspberry Pi 3 with the 64 bit version of Raspberry Pi OS. Reason is that TimescaleDB requires a 64 bit OS. Everything else would be fine on 32 bit and older Raspberry Pis.
+Installation tested on Raspberry Pi OS Lite version 11 (Debian bullseye). Minimum Hardware requirement is a Raspberry Pi 3 (64 bit) due to TimescaleDB not being 32 bit compatible.
+
 ```
 xzcat 2022-09-22-raspios-bullseye-armhf-lite.img.xz | sudo dd of=/dev/mmcblk0 bs=4M oflag=dsync status=progress
 ```
