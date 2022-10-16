@@ -15,8 +15,9 @@ Install the Mosquitto MQTT broker:
 ```
 sudo apt install mosquitto
 ```
-Create a file `/etc/mosquitto/conf.d/local.conf` and specify the username/password file:
+Create a file `/etc/mosquitto/conf.d/local.conf`, specify the username/password file and listen on all interfaces port 1883:
 ```
+listener 1883
 password_file /etc/mosquitto/pwfile
 ```
 Create a user `mqtt` with a new password:
