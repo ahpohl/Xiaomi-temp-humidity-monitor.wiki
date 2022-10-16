@@ -73,6 +73,6 @@ Now connect the ESP device to the Raspberry Pi and compile and flash the ESPHome
 ```
 esphome run nodemcu.yaml
 ```
-Check that the ESP device has found the Wifi network and successfully connected to the network and the MQTT broker. There is also a web interface at [http://nodemcu](http://nodemcu), which shows actual values and the device log output. After 10 minutes (latest) the values should be received from the device and shown in the table.
+Check that the ESP device has found the Wifi network and successfully connected to the network and the MQTT broker. There is also a web interface at [http://nodemcu](http://nodemcu), which shows the received values and the device log output. After 10 minutes (latest) the temp/humidity values should populate the initially empty table.
 
-# Database setup
+# Database Setup
