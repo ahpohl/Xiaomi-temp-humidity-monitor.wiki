@@ -144,11 +144,11 @@ curl -X POST http://localhost:1880/flows -H 'content-type: application/json' -d 
 The sensors flow looks like this:
 ![Fig: Node Red flow screenshot](images/node-red-sensors-flow.png)
 
-Now we have to enter the MQTT and PostgreSQL credentials.
+Now we have to enter the MQTT and PostgreSQL credentials:
 * Click on the `+/sensor/+/state` MQTT node, edit the MQTT server connection by clicking on the pen icon and enter the user "mqtt" and the password under the security tab. Click done.
-* Click on the `postgresql` node, edit the server connection and enter the credentials user "mqtt" and the password "mqtt" (or whatever you have chosen instead in the database setup section). Click done
+* Click on the `postgresql` node, edit the server connection and enter the user "mqtt" and the password "mqtt" (or whatever you have chosen in the database setup section). Click done
 * Hit the big red deploy button and load the new config
 
-At this point the payload from the Xiaomi temp/humidity sensor should be flowing from the MQTT node to the postgres node and inserted into the database. You can verify the data flow by enabling the debug nodes and watch the debug tab for errors.
+At this point the payload from the Xiaomi temp/humidity sensor should be flowing from the MQTT nodes to the postgresql node and inserted into the `esphome/live` table. You can verify the data flow by enabling the debug nodes and watch the debug tab for errors.
 
 # Grafana
