@@ -169,16 +169,16 @@ Follow the next steps:
 ## Configuration
 
 Configure the data source and import the dashboards: Configuration -> Data Sources -> Add Data Source -> PostgreSQL
-Enter the following details:
 
-Name: ESPHome
-Host: localhost:5432
-Database: esphome
-User: mqtt
-Password: mqtt (or whatever you have chosen)
-TLS/SSL Mode: disable
-PostgreSQL Version: 13
-TimescaleDB: enabled
+Enter the following details:
+* Name: ESPHome
+* Host: localhost:5432
+* Database: esphome
+* User: mqtt
+* Password: mqtt (or whatever you have chosen)
+* TLS/SSL Mode: disable
+* PostgreSQL Version: 13
+* TimescaleDB: enabled
 
 Click save & test
 
