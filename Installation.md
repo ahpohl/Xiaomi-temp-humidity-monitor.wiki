@@ -165,3 +165,24 @@ Follow the next steps:
 2. Open a browser and go to `http://<hostname>:3000`.
 3. Log in to Grafana with the default username admin, and the default password admin.
 4. Change the password for the admin user when asked.
+
+## Configuration
+
+Configure the data source and import the dashboards: Configuration -> Data Sources -> Add Data Source -> PostgreSQL
+Enter the following details:
+
+***
+Name: ESPHome
+Host: localhost:5432
+Database: esphome
+User: mqtt
+Password: mqtt (or whatever you have chosen)
+TLS/SSL Mode: disable
+PostgreSQL Version: 13
+TimescaleDB: enabled
+***
+
+Click save & test
+
+## Import Dashboards
+
