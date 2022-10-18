@@ -185,7 +185,3 @@ Click save & test
 ## Import Dashboards
 
 Dashboards -> Import -> Upload Json File (or paste json into text field)
-
-The following dashboards are available:
-* `live-data.json`: live data filtered by location (temp, humidity, battery level, signal strength)
-* `history.json`: daily and monthly temp/humidity averages filtered by location, month and year
